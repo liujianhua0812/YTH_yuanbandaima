@@ -1,0 +1,37 @@
+{
+  "id": "1549407",
+  "name": "yatouhang",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "43024501",
+      "name": "PM25-concentration",
+      "font_class": "PM25-concentration",
+      "unicode": "e61e",
+      "unicode_decimal": 58910
+    },
+    {
+      "icon_id": "43024500",
+      "name": "CO2-concentration",
+      "font_class": "CO2-concentration",
+      "unicode": "e61f",
+      "unicode_decimal": 58911
+    },
+    {
+      "icon_id": "43024499",
+      "name": "temperature",
+      "font_class": "temperature",
+      "unicode": "e620",
+      "unicode_decimal": 58912
+    },
+    {
+      "icon_id": "43024498",
+      "name": "humidity",
+      "font_class": "humidity",
+      "unicode": "e621",
+      "unicode_decimal": 58913
+    }
+  ]
+}

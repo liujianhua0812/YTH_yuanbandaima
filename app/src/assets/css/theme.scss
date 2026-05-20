@@ -1,0 +1,230 @@
+
+.full {
+  width: 100%;
+  height: 100%;
+}
+
+.full-h {
+  height: 100%;
+}
+
+.flex {
+  display: flex;
+}
+
+.bg-white {
+  background-color: white;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.justify-content-end {
+  justify-content: flex-end;
+}
+
+.justify-content-between {
+  justify-content: space-between;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+.topStyle{
+  padding-top: 5px;;
+}
+.adorn{
+  width: 2px;
+  height: 19px;
+  margin-right: 4px;
+  line-height: 35px;
+  display: inline-block;
+}
+.cumulativeText{
+  font-family: HarmonyOS Sans;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 23px;
+  color: #FFCE4F;
+}
+.bswText{
+  font-family: HarmonyOS Sans;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 23px;
+  color: #FFF
+}
+.gasText{
+  font-family: HarmonyOS Sans;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 23px;
+  color: #4FACFF;
+}
+.echartsOption{
+  width:calc(100%/4);
+  height:calc(100% - 40px);
+  padding:20px 0;
+}
+$type_map: (m: margin, p: padding);
+$direction_map: (t: top, r: right, l: left, b: bottom);
+@each $t in [m p] {
+  @each $d in [t r b l] {
+    $i: 0;
+    @while $i <= 100 {
+      .#{$t}-#{$d}-#{$i} {
+        #{map-get($type_map, $t)}-#{map-get($direction_map, $d)}: #{$i}px !important;
+      }
+      .#{$t}-#{$i} {
+        #{map-get($type_map, $t)}: #{$i}px !important;
+      }
+      $i: $i + 1;
+    }
+  }
+}
+
+$direction_map: (
+  primary: #027AFF,
+  link: #4FACFF,
+  gold: gold,
+  green: green,
+  success: #67C23A,
+  purple: #0a1b31,
+  brown: brown,
+  warning: #E6A23C,
+  danger: #F56C6C,
+  info: #909399,
+  muted: #B0B0B0,
+  white: #FFFFFF,
+  black: #000000,
+  stat: rgb(0, 226, 255),
+  active: rgb(0, 255, 3),
+  closed: rgb(255, 0, 0),
+  primary-light: rgb(236, 245, 255)
+);
+
+@each $k, $v in $direction_map {
+  .text-#{$k} {
+    color: $v !important;
+  }
+  .bg-#{$k} {
+    background-color: $v !important;
+  }
+}
+
+.text-xl {
+  font-size: 32px !important;
+}
+
+.text-regular {
+  font-size: 16px;
+}
+
+.text-large {
+  font-size: 20px !important;
+}
+
+.text-bold {
+  font-weight: 600 !important;
+}
+
+.text-normal {
+  font-weight: 400 !important;
+}
+
+.page-component__scroll {
+  height: 100%;
+  overflow-x: hidden;
+}
+
+.pull-right {
+  float: right;
+}
+
+.pointer {
+  cursor: pointer
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+.full-w {
+  width: 100% !important;
+}
+
+@media (max-width: 2560px) {
+  .xxl-only {
+    display: none !important;
+  }
+
+  .hidden-xxl {
+    display: inherit;
+  }
+}
+
+@media (min-width: 2561px) {
+  .xxl-only {
+    display: inherit;
+  }
+
+  .hidden-xxl {
+    display: none !important;
+  }
+}
+
+// 边框圆角的样式，格式为.border-radius-x，x是[1,20]间的整数，表示圆角化的强度
+$i: 0;
+@while $i <= 20 {
+  .border-radius-#{$i} {
+    border-radius: #{$i}px !important;
+  }
+  $i: $i + 1;
+}
+
+.abs-container {
+  position: relative;
+}
+
+.abs-container-empty {
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+.abs {
+  position: absolute;
+}
+
+.overflow-ellipsis {
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.down {
+  color: #00EC1C !important;
+}
+
+.up {
+  color: #FF2D2D !important;
+}
+
+.no-decoration {
+  text-decoration: none;
+}
+
+.info-panel {
+  padding: 15px;
+  background: linear-gradient(100deg, rgba(0, 108, 208, 0.6) 2.09%, #002548 100.55%) !important;
+  border-radius: 5px;
+  min-width: 200px;
+}
